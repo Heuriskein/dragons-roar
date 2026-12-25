@@ -210,7 +210,7 @@ Cards marked ✦ are the original designs.
 ### Rank 10: four cards
 | Name | Power |
 |---|---|
-| **The Champion** | ◆ **Ongoing:** You win every tie at the prestige that you are part of. |
+| **The Champion** | ◆ **Ongoing:** If your first card compared at the prestige (normally your highest) ties another player's, you beat them. Don't compare any more cards. |
 | **The Bard** | ⚡ **On play:** Take 1 dragon from the pot for each card in your tableau. |
 | **The Inquisitor** | ⚡ **On play:** Target another player. They show their hand to the whole table. |
 | **Temperance** | ◆ **Ongoing:** If The Herald is also in play, no effect. Otherwise, the value of the cry is 1 (the cry card's rank at the prestige is unaffected). |

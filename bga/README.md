@@ -49,7 +49,6 @@ to stay within the default string-parameter filter.
 ## Calls I made where the text leaves room
 
 - **The Lovers / The Prince** ("may count as") are applied automatically when they help, never under The Hanged Man.
-- **The Champion** wins when its owner's top card ties another player's top card.
 - **The Jailer** can only target a player whose turn this lap is still to come (otherwise "skip their turn this lap" can't happen).
 - **The Necromancer:** "the rest back in any order" is simplified to choosing which card ends up on top.
 - **The Star:** the card you put back takes the slot of the one you took (no reordering).
