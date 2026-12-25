@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
-require __DIR__ . '/../threedragonante/modules/php/Engine.php';
-use Bga\Games\ThreeDragonAnte\{Engine, Cards};
+require __DIR__ . '/../dragonsroar/modules/php/Engine.php';
+use Bga\Games\DragonsRoar\{Engine, Cards};
 $id = fn($k) => Cards::idOf($k);
 // cards by rank for filler
 $byRank = []; foreach (Cards::all() as $i => $c) $byRank[$c['rank']][] = $i;

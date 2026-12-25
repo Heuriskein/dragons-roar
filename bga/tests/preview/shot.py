@@ -14,7 +14,7 @@ with sync_playwright() as p:
     pg.goto('http://127.0.0.1:8765/tests/preview/index.html')
     pg.wait_for_timeout(800)
     pg.screenshot(path=sys.argv[1], full_page=True)
-    sel = pg.query_selector('.tda-selectable')
+    sel = pg.query_selector('.dr-selectable')
     if sel:
         sel.click(); pg.wait_for_timeout(100); print('title after click:', pg.title())
     print('errors:', errs)

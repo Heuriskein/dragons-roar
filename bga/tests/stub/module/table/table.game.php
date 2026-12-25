@@ -49,7 +49,7 @@ abstract class Table {
         foreach ($ps as $pid => $p) $out[$pid] = ['id' => $pid, 'player_id' => $pid, 'score' => $p['score']];
         return $out;
     }
-    public function getGameinfos() { include __DIR__ . '/../../../../threedragonante/gameinfos.inc.php'; return $gameinfos; }
+    public function getGameinfos() { include __DIR__ . '/../../../../dragonsroar/gameinfos.inc.php'; return $gameinfos; }
     public function reattributeColorsBasedOnPreferences($a, $b) {}
     public function reloadPlayersBasicInfos() {}
     public function loadPlayersBasicInfos() { return self::$db['players']; }

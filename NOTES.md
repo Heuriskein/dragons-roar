@@ -1,4 +1,4 @@
-# Three Dragon Ante: Notes
+# Dragon's Roar: Notes
 
 *Strategy and commentary. None of this is rules; see RULES.md for those.*
 

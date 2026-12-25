@@ -1,4 +1,4 @@
-# Three Dragon Ante: Open Edge Cases
+# Dragon's Roar: Open Edge Cases
 
 *Rules holes found in review (2026-12-14). Tick each one off once RULES.md settles it.*
 

@@ -1,4 +1,4 @@
-# Three Dragon Ante
+# Dragon's Roar
 
 *A betting card game for 3 to 5 players.*
 

@@ -1,4 +1,4 @@
--- Three Dragon Ante — Tournament Play
+-- Dragon's Roar — Tournament Play
 -- The whole rules-engine state is one JSON document (see modules/php/Engine.php).
 CREATE TABLE IF NOT EXISTS `tda_state` (
   `id` INT UNSIGNED NOT NULL,

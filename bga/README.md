@@ -1,18 +1,18 @@
-# Three Dragon Ante: Tournament — Board Game Arena implementation
+# Dragon's Roar: Tournament — Board Game Arena implementation
 
 A BGA Studio project for the tournament rules in `TOURNAMENT.md` (on top of `RULES.md`) from
-Heuriskein/three-dragon-ante, branch `tournament`, commit `fe5e1b9`.
+Heuriskein/dragons-roar, branch `tournament`, commit `fe5e1b9`.
 
 ## Layout
 
 ```
-threedragonante/            ← upload this folder to your BGA Studio project
+dragonsroar/                ← upload this folder to your BGA Studio project
   modules/php/Cards.php     all 49 cards: rank, power kinds, card text
   modules/php/Engine.php    the complete rules engine (no BGA dependencies)
   modules/php/Game.php      BGA glue: persistence, state machine, notifications
   states.inc.php            two working states: "next" (engine runs) and "decision"
   dbmodel.sql               one table holding the engine state as JSON
-  threedragonante.js/.css   client: renders snapshots, generic decision UI
+  dragonsroar.js/.css       client: renders snapshots, generic decision UI
   gameinfos.inc.php, stats.json, gameoptions.json, gamepreferences.json
 tests/
   sim.php        random-bot stress test: php tests/sim.php [games] [seed] [stake]
@@ -23,10 +23,10 @@ tests/
 
 ## Putting it into BGA Studio
 
-1. In BGA Studio, create a project named `threedragonante` (if you use another name, rename
+1. In BGA Studio, create a project named `dragonsroar` (if you use another name, rename
    the `.js`/`.css` files and change `getGameName()`, the JS `declare('bgagame.…')` and
-   the PHP namespace `Bga\Games\ThreeDragonAnte`).
-2. Copy the contents of `threedragonante/` over the generated project by SFTP. Delete the
+   the PHP namespace `Bga\Games\DragonsRoar`).
+2. Copy the contents of `dragonsroar/` over the generated project by SFTP. Delete the
    template's own `Game.php`/state files that these replace.
 3. Reload the game in Studio (Manage game → reload game informations, then start a table).
 
@@ -70,5 +70,6 @@ Not verified: it hasn't run on BGA's real servers. Expect small framework-level 
 (the stub only mimics the BGA calls this project uses). There's no card art; cards are drawn in CSS with
 their full text, and you'll need box art and a game icon before BGA will publish it.
 
-Publishing publicly on BGA also needs the rights holder's agreement, and "Three Dragon Ante" is a
-Wizards of the Coast name. A private Studio project is fine for playtesting.
+The game is a reworking of Wizards of the Coast's Three Dragon Ante, renamed so it doesn't use their
+name. Check BGA's licensing requirements before publishing publicly; a private Studio project is fine
+for playtesting.

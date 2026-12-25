@@ -2,7 +2,7 @@
 /**
  *------
  * BGA framework: Gregory Isabelli & Emmanuel Colin & BoardGameArena
- * Three Dragon Ante — Tournament Play implementation
+ * Dragon's Roar — Tournament Play implementation
  * -----
  *
  * All rules live in Engine.php. This class only stores the engine state, maps
@@ -14,7 +14,7 @@
  */
 declare(strict_types=1);
 
-namespace Bga\Games\ThreeDragonAnte;
+namespace Bga\Games\DragonsRoar;
 
 require_once(APP_GAMEMODULE_PATH . 'module/table/table.game.php');
 require_once __DIR__ . '/Engine.php';
@@ -29,7 +29,7 @@ class Game extends \Table
 
     protected function getGameName()
     {
-        return 'threedragonante';
+        return 'dragonsroar';
     }
 
     // ------------------------------------------------------------------

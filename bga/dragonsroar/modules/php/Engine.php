@@ -1,16 +1,16 @@
 <?php
 /**
- * Three Dragon Ante — Tournament play. Pure rules engine, no BGA dependencies.
+ * Dragon's Roar — Tournament play. Pure rules engine, no BGA dependencies.
  *
  * The engine is a resumable task machine. All state lives in $this->s (plain arrays,
  * JSON-serialisable). Tasks sit on a stack; a task that needs a player's decision puts
  * itself back on the stack and sets $s['pending']. answer() feeds the choice back in.
  *
- * Rules: RULES.md + TOURNAMENT.md (Heuriskein/three-dragon-ante, branch "tournament").
+ * Rules: RULES.md + TOURNAMENT.md (Heuriskein/dragons-roar, branch "tournament").
  */
 declare(strict_types=1);
 
-namespace Bga\Games\ThreeDragonAnte;
+namespace Bga\Games\DragonsRoar;
 
 require_once __DIR__ . '/Cards.php';
 

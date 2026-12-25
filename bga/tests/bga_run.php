@@ -2,13 +2,13 @@
 // Drive Game.php through full games with the stub framework: php tests/bga_run.php [games] [stake]
 declare(strict_types=1);
 define('APP_GAMEMODULE_PATH', __DIR__ . '/stub/');
-require __DIR__ . '/../threedragonante/modules/php/Game.php';
-use Bga\Games\ThreeDragonAnte\Game;
-use Bga\Games\ThreeDragonAnte\Engine;
+require __DIR__ . '/../dragonsroar/modules/php/Game.php';
+use Bga\Games\DragonsRoar\Game;
+use Bga\Games\DragonsRoar\Engine;
 
 $games = (int)($argv[1] ?? 20);
 mt_srand(7);
-include __DIR__ . '/../threedragonante/states.inc.php';
+include __DIR__ . '/../dragonsroar/states.inc.php';
 for ($g = 0; $g < $games; $g++) {
     Table::$db = ['state' => null, 'players' => []]; Table::$notifs = [];
     $n = 3 + $g % 3;

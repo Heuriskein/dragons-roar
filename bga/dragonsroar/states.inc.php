@@ -1,6 +1,6 @@
 <?php
 /**
- * Three Dragon Ante — Tournament Play: state machine.
+ * Dragon's Roar — Tournament Play: state machine.
  *
  * The rules engine decides who acts and what they choose from, so there are only two
  * working states: "next" runs the engine, "decision" waits for the active player.

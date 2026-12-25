@@ -1,11 +1,11 @@
 <?php
 /**
- * Three Dragon Ante (Tournament) — card material.
+ * Dragon's Roar (Tournament) — card material.
  * 49 cards, every power unique. Card id = position in this list (1..49).
  */
 declare(strict_types=1);
 
-namespace Bga\Games\ThreeDragonAnte;
+namespace Bga\Games\DragonsRoar;
 
 if (!function_exists('clienttranslate')) {
     function clienttranslate(string $s): string { return $s; }

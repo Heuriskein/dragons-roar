@@ -1,6 +1,6 @@
 <?php
 $gameinfos = [
-    'game_name' => 'Three Dragon Ante: Tournament',
+    'game_name' => 'Dragon\'s Roar: Tournament',
     'publisher' => '',
     'publisher_website' => '',
     'publisher_bgg_id' => 0,

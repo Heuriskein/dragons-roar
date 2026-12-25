@@ -1,4 +1,4 @@
-# Three Dragon Ante: Tournament Notes
+# Dragon's Roar: Tournament Notes
 
 *Strategy and commentary for tournament play. None of this is rules; see TOURNAMENT.md and RULES.md for those.*
 

@@ -2,10 +2,10 @@
 // Random-bot stress test for the engine: php tests/sim.php [games] [seed]
 declare(strict_types=1);
 
-use Bga\Games\ThreeDragonAnte\Engine;
-use Bga\Games\ThreeDragonAnte\Cards;
+use Bga\Games\DragonsRoar\Engine;
+use Bga\Games\DragonsRoar\Cards;
 
-require __DIR__ . '/../threedragonante/modules/php/Engine.php';
+require __DIR__ . '/../dragonsroar/modules/php/Engine.php';
 
 $games = (int)($argv[1] ?? 300);
 $seed = (int)($argv[2] ?? 1);

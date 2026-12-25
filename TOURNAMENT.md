@@ -1,4 +1,4 @@
-# Three Dragon Ante: Tournament Play
+# Dragon's Roar: Tournament Play
 
 *Rules for a game with a fixed stake and a definite end.*
 

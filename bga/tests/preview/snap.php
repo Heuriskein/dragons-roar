@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
-require __DIR__ . '/../../threedragonante/modules/php/Engine.php';
-use Bga\Games\ThreeDragonAnte\{Engine, Cards};
+require __DIR__ . '/../../dragonsroar/modules/php/Engine.php';
+use Bga\Games\DragonsRoar\{Engine, Cards};
 mt_srand((int)($argv[1] ?? 11));
 $seats = [101, 102, 103, 104];
 $names = [101 => 'Ryan', 102 => 'Morgan', 103 => 'Sasha', 104 => 'Dee'];
